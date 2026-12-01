@@ -88,9 +88,7 @@ only):
 | scikit-learn / matplotlib / sympy / pydantic | 1.7.2 / 3.6.3 / 1.14.0 / 1.10.15 |
 
 ```bash
-# obtain the release archive (repository URL to be filled in after the
-# researchers create the GitHub repository; until then use the release ZIP)
-unzip Matformer-DR_GitHub_Final.zip
+git clone https://github.com/x18949091864-creator/Matformer-DR.git
 cd Matformer-DR
 conda env create -f environment.yml          # or: python -m venv .venv && pip install -r requirements.txt
 conda activate matformer-dr

@@ -1,9 +1,10 @@
 cff-version: 1.2.0
-message: "Cite the upstream Matformer study for the backbone. The Matformer-DR manuscript is in preparation and has no DOI yet; please fill in the authors and publication data after acceptance. The repository-code field is intentionally omitted until the researchers create the official Matformer-DR GitHub repository."
+message: "Cite the upstream Matformer study for the backbone. The Matformer-DR manuscript is in preparation and has no DOI yet; please fill in the authors and publication data after acceptance."
 title: "Matformer-DR: Selective radial residual message correction for crystal property prediction"
 type: software
 authors:
   - name: "Matformer-DR research project (author list to be supplied by the authors)"
+repository-code: "https://github.com/x18949091864-creator/Matformer-DR"
 preferred-citation:
   type: unpublished
   title: "Matformer-DR: Selective radial residual message correction for crystal property prediction"
