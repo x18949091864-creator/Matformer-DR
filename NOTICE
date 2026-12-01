@@ -1,0 +1,26 @@
+The upstream Matformer source vendored in this repository (src/matformer, the
+runtime snapshot under src/experiments/MP_FE_FiveTask_Batch32_v1/official_snapshot/,
+and src/official_source_snapshot/) is distributed under the MIT notice in
+LICENSE.upstream (also reproduced with a scope preamble in LICENSE).
+Attribution and the frozen upstream commit (9fd30550829b313ff6a1bf819ebe6bcaaeb72b52)
+are documented in docs/UPSTREAM_PROVENANCE.md and patches/README.md; the
+per-file classification is in CODE_PROVENANCE.csv.
+
+No license is granted for the new Matformer-DR research code or for the
+bundled research outputs (results tables, split ID archives, verification
+reports, manuscript figures). The researchers have not chosen a license;
+distribution and further licensing of the research extension and its outputs
+require confirmation by the researchers and rightsholders. This repository is
+NOT described as MIT-licensed or fully open-source as a whole.
+
+Official datasets (JARVIS-DFT, MP/MEGNet snapshots, MP Bulk partitions), full
+model weights, graph caches, material-level captures and private execution
+receipts are external to this repository and remain subject to their
+respective terms. This release ships no dataset bytes, no model weights and
+no training logs.
+
+Status note: all experiments reported in the accompanying manuscript are
+completed; DR-All results are verified (docs/MP_BULK_DRALL_VERIFICATION.md)
+and JARVIS OPT Standard is a normal completed training
+(docs/OPT_VERIFICATION.md). See REPRODUCIBILITY_MATRIX.csv for the evidence
+level of each result.

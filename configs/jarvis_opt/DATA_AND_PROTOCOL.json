@@ -1,0 +1,102 @@
+{
+  "source": "JARVIS-DFT 3D 2021",
+  "official_source": "https://figshare.com/ndownloader/files/29204826",
+  "artifacts": {
+    "archive": {
+      "name": "jdft_3d-8-18-2021.json.zip",
+      "SHA256": "03e5af365067117d97c73b83fc74b86f79cdba4cc592b346f5aa2209a24c3925"
+    },
+    "split": {
+      "name": "split_manifest.json",
+      "SHA256": "899061a5883b4dd6d3f44537fed32bb6a77f67c6f72faac8f47239f34a85f80d"
+    },
+    "metadata": {
+      "name": "task_config.json",
+      "SHA256": "d37a876caeb5a6d8cb8d8c7a3b24c7038d6975e8e37181bcec8776618cc7d180"
+    }
+  },
+  "counts": [
+    44578,
+    5572,
+    5572
+  ],
+  "target": "optb88vdw_bandgap",
+  "unit": "eV",
+  "normalization": {
+    "mean": 0.6863698909776121,
+    "std": 1.4048276150545387,
+    "ddof": 0,
+    "count": 44578,
+    "source": "train_only"
+  },
+  "actual_DR_config": {
+    "version": "9fd30550829b313ff6a1bf819ebe6bcaaeb72b52",
+    "dataset": "dft_3d",
+    "target": "optb88vdw_bandgap",
+    "atom_features": "cgcnn",
+    "neighbor_strategy": "k-nearest",
+    "id_tag": "jid",
+    "random_seed": 123,
+    "classification_threshold": null,
+    "n_val": null,
+    "n_test": null,
+    "n_train": null,
+    "train_ratio": 0.8,
+    "val_ratio": 0.1,
+    "test_ratio": 0.1,
+    "target_multiplication_factor": null,
+    "epochs": 300,
+    "batch_size": 64,
+    "weight_decay": 1e-05,
+    "learning_rate": 0.0008,
+    "filename": "sample",
+    "warmup_steps": 2000,
+    "criterion": "mse",
+    "optimizer": "adamw",
+    "scheduler": "onecycle",
+    "pin_memory": false,
+    "save_dataloader": false,
+    "write_checkpoint": true,
+    "write_predictions": true,
+    "store_outputs": true,
+    "progress": true,
+    "log_tensorboard": false,
+    "standard_scalar_and_pca": false,
+    "use_canonize": true,
+    "num_workers": 10,
+    "cutoff": 8.0,
+    "max_neighbors": 12,
+    "keep_data_order": false,
+    "distributed": false,
+    "n_early_stopping": null,
+    "output_dir": "@workspace/ppaic_s1_pilot/bandgap_opt_300_runs",
+    "matrix_input": false,
+    "pyg_input": true,
+    "use_lattice": true,
+    "use_angle": false,
+    "model": {
+      "name": "matformer",
+      "conv_layers": 5,
+      "edge_layers": 0,
+      "atom_input_features": 92,
+      "edge_features": 128,
+      "triplet_input_features": 40,
+      "node_features": 128,
+      "fc_layers": 1,
+      "fc_features": 128,
+      "output_features": 1,
+      "node_layer_head": 4,
+      "edge_layer_head": 4,
+      "nn_based": false,
+      "link": "identity",
+      "zero_inflated": false,
+      "use_angle": false,
+      "angle_lattice": false,
+      "classification": false
+    }
+  },
+  "epochs": 300,
+  "training_steps": 208800,
+  "test_checkpoint": "FINAL_EPOCH300; Standard is a normal completed training (V3-verified checkpoints and exports, see V3_OPT_STANDARD_BINDINGS.json)",
+  "split_type": "historical positional membership bound to JARVIS FE archive, target validity audited"
+}

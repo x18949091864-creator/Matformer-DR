@@ -1,0 +1,22 @@
+{
+  "pytorch": "2.2.1+cu121",
+  "CUDA": "12.1",
+  "torch_scatter": "2.1.2+pt22cu121",
+  "other_current_package_metadata": {
+    "numpy": "1.26.4",
+    "pandas": "1.5.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.6.3",
+    "pyarrow": "19.0.1",
+    "torch": "2.2.1+cu121",
+    "torch-scatter": "2.1.2+pt22cu121",
+    "torch-geometric": "2.5.2",
+    "jarvis-tools": "2022.9.16",
+    "pymatgen": "NOT_RESOLVED_IN_THIS_ENVIRONMENT",
+    "scikit-learn": "1.7.2",
+    "pydantic": "1.10.15",
+    "pytorch-ignite": "0.4.13"
+  },
+  "scope": "Reference versions only; not an environment guaranteed to reproduce full historical training. Pymatgen was isolated separately in original mechanism workflow.",
+  "installed_for_this_CPU_package": false
+}

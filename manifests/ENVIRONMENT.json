@@ -1,0 +1,20 @@
+{
+  "python": "3.10.21",
+  "packages": {
+    "torch": "2.2.1+cu121",
+    "torch-geometric": "2.5.2",
+    "torch-scatter": "2.1.2+pt22cu121",
+    "torch-sparse": "0.6.18+pt22cu121",
+    "pytorch-ignite": "0.4.13",
+    "jarvis-tools": "2022.9.16",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "pandas": "1.5.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.6.3",
+    "sympy": "1.14.0",
+    "pydantic": "1.10.15"
+  },
+  "CUDA_runtime": "12.1",
+  "official_Matformer_commit": "9fd30550829b313ff6a1bf819ebe6bcaaeb72b52"
+}

@@ -1,0 +1,26 @@
+{
+  "label": "mp_Standard_minus_DR",
+  "materials": 4239,
+  "seeds": [
+    123,
+    42,
+    2025
+  ],
+  "seed_mean_gain": {
+    "123": 0.0007792256441973593,
+    "42": 0.00014015912301298342,
+    "2025": 0.000913888040481057
+  },
+  "seed_paired_gain_sd_ddof1": 0.0004133594918868815,
+  "mean_gain_control_minus_DR": 0.0006110909358971332,
+  "median_material_mean_gain": -4.840398975340203e-06,
+  "DR_better_material_share_mean_across_seeds": 0.4996461429582449,
+  "DR_worse_material_share_mean_across_seeds": 0.5003538570417552,
+  "material_cluster_bootstrap_CI95_conditional_on_fixed_3_seeds": [
+    0.00015058754472087077,
+    0.0010954165457886945
+  ],
+  "gain_excluding_top1pct_abs_effect_materials": 3.283177142346277e-05,
+  "excluded_material_count_top1pct": 43,
+  "CI_scope": "Materials resampled as clusters preserving all paired seeds. Does NOT quantify population-of-seeds uncertainty."
+}

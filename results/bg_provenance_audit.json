@@ -1,0 +1,25 @@
+{
+  "status": "OPT_STANDARD_V3_VERIFIED_WITH_RECONSTRUCTED_EXPORT_BINDING",
+  "selection": "Final300 for DR/EP/Mask/TrainShuffle; Standard checkpoint-path chain verified in the V3 audit",
+  "seed_order": [
+    42,
+    123,
+    3407
+  ],
+  "Standard_minus_DR_per_seed": {
+    "42": 0.0005022416948911035,
+    "123": 0.0064208950451278,
+    "3407": -0.0016453426637998148
+  },
+  "Standard_minus_DR_mean": 0.0017592646920730297,
+  "relative_mean_MAE_improvement_pct": 1.269103330591098,
+  "seed_direction_DR_better": 2,
+  "v3_audit": {
+    "date": "2026-12-01",
+    "checkpoint_SHA_verified_on_disk": "all three Standard seeds (matches binding registry)",
+    "export_verified": "test_predictions_verified.csv, 5,572 rows per seed, SHA256 pinned; recomputed per-seed MAE 0.140947803299639 / 0.139990979315426 / 0.134929173050995; three-seed mean 0.138622651889 +- 0.0032342259472 equals the paper value at full precision",
+    "binding_note": "The contemporaneous receipt binding checkpoint_SHA256 -> export_SHA256 inside the export directories is absent; the binding was reconstructed in the V3 audit and is recorded in configs/jarvis_opt/V3_OPT_STANDARD_BINDINGS.json. It must not be presented as a contemporaneous proof.",
+    "elevation": "Obsolete CONDITIONAL_STANDARD_SOURCE wording retired; OPT Standard is recorded as NORMAL_TRAINING_VERIFIED_V3 with the binding caveat retained."
+  },
+  "shuffle_caveat": "BG inference-time radial shuffle (~0.54) differs causally from TRAIN_SHUFFLE (~0.14); never pool as one control."
+}

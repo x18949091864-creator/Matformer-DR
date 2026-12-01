@@ -1,0 +1,49 @@
+{
+  "official_figshare": "https://figshare.com/projects/Bulk_and_shear_datasets/165430",
+  "counts": {
+    "train": 4664,
+    "val": 393,
+    "test": 393
+  },
+  "normalization": {
+    "mean": 1.9352313585523846,
+    "std": 0.36424715045168876,
+    "ddof": 0,
+    "count": 4664,
+    "space": "log10(GPa)"
+  },
+  "identity_SHA256": "9997c9771011c10e950cca08e63d1c6f3dcd7747c134cbec792df99d3646eda1",
+  "bindings": {
+    "train": {
+      "name": "bulk_megnet_train.pkl",
+      "SHA256": "a2ab536c7e659745c084dfae44f88c8b341d7768305f4fb632c73a10fd05d72a"
+    },
+    "val": {
+      "name": "bulk_megnet_val.pkl",
+      "SHA256": "bb2ef0895bf17a1e22ded01a21bda33d81ec4f93557bb1ea80bac11e641a7e55"
+    },
+    "test": {
+      "name": "bulk_megnet_test.pkl",
+      "SHA256": "680826542d6228a2327eda27cd41d756019d91cf474bffd559273c5935b62167"
+    }
+  },
+  "ordered": {
+    "train": {
+      "ordered_ID_SHA256": "6d93226d59b9d65ee8227ab914581457b0d60f6c8cabac9e7325c2596760ae29",
+      "ordered_structure_SHA256": "b89c56f456c7e7fc6b7f1605c1caaf1e33faccd68960069d9cef7b78c60eb8c6"
+    },
+    "val": {
+      "ordered_ID_SHA256": "17680bc6c324b73bc28230203e2e3cab8b976a74a57849f883d6e1431df97743",
+      "ordered_structure_SHA256": "d44aad3be1bfecc11223c6b618aa389395c26343e48c723d5d542dd62943ff17"
+    },
+    "test": {
+      "ordered_ID_SHA256": "f8c535b11bedc2cc0586af5aa3a1146ed2ada68ed692a21aff9480877f042cd0",
+      "ordered_structure_SHA256": "b6600b7cda0ba86f2d55ae44fb949a939e71f1a75793f190fd581b1eb082d473"
+    }
+  },
+  "ordered_graph_payload_SHA256": {
+    "train": "46cec274185dff0e3ecefe21a55bc816981f7fc5a5088f4933f5130e4ab7512a",
+    "val": "3acd1ee71f8e3ea8667b2f1da8a1a50124d5ef02f0a19b24441bbadb5f0b319e",
+    "test": "dbcf269b0a9e237c84d7ea5b1a92a7d2058aad8392d3f50c1492ad67aba5c5de"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "label": "jarvis_Active_minus_DR",
+  "materials": 5572,
+  "seeds": [
+    123,
+    42,
+    3407
+  ],
+  "seed_mean_gain": {
+    "123": 0.00041910616585181875,
+    "42": 1.9319793393240885e-05,
+    "3407": 0.00024352279236914307
+  },
+  "seed_paired_gain_sd_ddof1": 0.00020038531607752345,
+  "mean_gain_control_minus_DR": 0.00022731625053806754,
+  "median_material_mean_gain": -8.209246358881206e-05,
+  "DR_better_material_share_mean_across_seeds": 0.4933596554199569,
+  "DR_worse_material_share_mean_across_seeds": 0.506640344580043,
+  "material_cluster_bootstrap_CI95_conditional_on_fixed_3_seeds": [
+    -0.00036460812079177804,
+    0.0007938858280328253
+  ],
+  "gain_excluding_top1pct_abs_effect_materials": 0.00021296691046186595,
+  "excluded_material_count_top1pct": 56,
+  "CI_scope": "Materials resampled as clusters preserving all paired seeds. Does NOT quantify population-of-seeds uncertainty."
+}

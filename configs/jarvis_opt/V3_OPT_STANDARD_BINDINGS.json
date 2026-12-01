@@ -1,0 +1,65 @@
+{
+  "scope": "V3 audit reconstruction of OPT Standard (BG_A0) evidence bindings. These bindings are RECONSTRUCTED in the V3 audit (2026-12-01) from artifacts on the Windows research tree; they are NOT the contemporaneous receipts whose absence was recorded by the Stage17 targeted provenance audit. They must not be presented as contemporaneous proof.",
+  "task": "JARVIS OPT band gap",
+  "target": "optb88vdw_bandgap",
+  "unit": "eV",
+  "epochs": 300,
+  "batch_size": 64,
+  "learning_rate": 0.0008,
+  "weight_decay": 1e-05,
+  "optimizer": "adamw",
+  "scheduler": "onecycle",
+  "split": {"train": 44578, "validation": 5572, "test": 5572, "mode": "0.8/0.1/0.1 positional membership bound to JARVIS FE archive"},
+  "normalization": {"mean": 0.6863698909776121, "std": 1.4048276150545387, "ddof": 0, "count": 44578, "source": "train_only"},
+  "bindings": {
+    "Standard_123": {
+      "run_dir": "<RESEARCH_TREE>\\matformer_bandgap_official_seed123_300epoch_20261017_180731_resume_20261018_114415",
+      "checkpoint": "checkpoint_300.pt",
+      "checkpoint_SHA256": "872e49e56aa9d462c6b79ffa547e29cb4b6fb64f13ede412d549e48c5d2aaa67",
+      "checkpoint_SHA_verified_on_disk_V3": true,
+      "binding_registry_match": "jarvis_opt_Standard_123",
+      "val_history_epochs": 300,
+      "export": "matformer_bandgap_official_seed123_300epoch_20261017_180731_resume_20261018_114415_sample_export_20261019_175704\\test_predictions_verified.csv",
+      "export_rows": 5572,
+      "export_SHA256": "2bf0b36624dcb3b182b321349dfcc4bfa8bd2da50171cb7e7b840418d5cb6a78",
+      "export_MAE": 0.140947803299639,
+      "export_RMSE": 0.441554489829136
+    },
+    "Standard_42": {
+      "run_dir": "<RESEARCH_TREE>\\matformer_bandgap_official_seed42_300epoch_20261017_123313",
+      "checkpoint": "checkpoint_300.pt",
+      "checkpoint_SHA256": "9e7930a4ff64fd830022b4101c51886b9db35e6dbeda4d8307815a2cca382dbe",
+      "checkpoint_SHA_verified_on_disk_V3": true,
+      "binding_registry_match": "jarvis_opt_Standard_42",
+      "val_history_epochs": 300,
+      "export": "matformer_bandgap_official_seed42_300epoch_20261017_123313_sample_export_20261019_175704\\test_predictions_verified.csv",
+      "export_rows": 5572,
+      "export_SHA256": "ec20bab4c113f35c2a14a4bf1e602fa4b9a66ecc3b8da271f3ae117e3599e386",
+      "export_MAE": 0.139990979315426,
+      "export_RMSE": 0.439243088229606
+    },
+    "Standard_3407": {
+      "run_dir": "<RESEARCH_TREE>\\matformer_bandgap_official_seed3407_300epoch",
+      "checkpoint": "checkpoint_300.pt",
+      "checkpoint_SHA256": "d5d0ab1504e96ce75d6c395aeae3ef0861ac13725649385565d9376f98f4af6f",
+      "checkpoint_SHA_verified_on_disk_V3": true,
+      "binding_registry_match": "jarvis_opt_Standard_3407",
+      "val_history_epochs": 300,
+      "export": "matformer_bandgap_official_seed3407_300epoch_sample_export_20261019_175704\\test_predictions_verified.csv",
+      "export_rows": 5572,
+      "export_SHA256": "a0bbdb22c36df73b12cc9c21fd81fafa6346904730e4a0059b8979c3983dde16",
+      "export_MAE": 0.134929173050995,
+      "export_RMSE": 0.427635707805082
+    }
+  },
+  "three_seed": {
+    "mean_MAE": 0.138622651889,
+    "sample_sd_MAE": 0.0032342259472,
+    "paper_Table3": "0.138623 +- 0.003234"
+  },
+  "missing_for_full_closure": [
+    "Contemporaneous receipt binding checkpoint_SHA256 -> export_SHA256 inside the export/run directories (absent; Stage17 BG_TARGETED_PROVENANCE_SEARCH.json: contemporaneous_hash_link=false)",
+    "metrics.json / R2 records for OPT per seed (not found anywhere in the local tree)",
+    "OPT DR/EP/Mask/TrainShuffle run directories and per-material prediction exports on this machine (Linux-hosted paths recorded in Stage13 FINAL_CHECKPOINT_TEST_PROVENANCE.csv)"
+  ]
+}

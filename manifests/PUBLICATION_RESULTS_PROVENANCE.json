@@ -1,0 +1,202 @@
+{
+  "previous_release_SHA256": "d269a5082ed4b1a8fc88021e25aa37c8f6053195e3d0f29708ef6b725c2ab41d",
+  "Stage19_inference_receipt_SHA256": "ddc5debec5d89bbd30a670423c737b5d5377ad114808ccd30b8d0a17091fdab0",
+  "Stage19_analysis_receipt_SHA256": "eedf71b4b2039fa157bf8dcca75e1c1280958a49d392353c5bb80fbd9000b245",
+  "Stage19_checkpoint_binding_SHA256": "6769921bdef67300d95e4d0d002970dc17f8e46c7c7f98dcc5aab0311d2bf28e",
+  "Stage19_replays": [
+    {
+      "id": "analysis_reproduction_20261125T022802_538038Z",
+      "receipt_SHA256": "eedf71b4b2039fa157bf8dcca75e1c1280958a49d392353c5bb80fbd9000b245",
+      "nine_result_files_match": true
+    },
+    {
+      "id": "analysis_reproduction_20261125T022809_362040Z",
+      "receipt_SHA256": "eedf71b4b2039fa157bf8dcca75e1c1280958a49d392353c5bb80fbd9000b245",
+      "nine_result_files_match": true
+    }
+  ],
+  "result_sources": {
+    "MP_BULK_FOUR_MODEL_SUMMARY.csv": {
+      "SHA256": "f03669ee2a0278c2b2dccb705df35fa61432d811e2b7cd801d0ed21f3a7b4215",
+      "origin": "Stage19 formal summary. Four verified rows are selected."
+    },
+    "MP_BULK_FINAL500_PER_SEED.csv": {
+      "SHA256": "2686aa463dfa5187954dd46494690d2746a075fb9d9b77aa94cddcbed06f40be",
+      "origin": "Stage19 formal metrics with checked prediction and checkpoint digests."
+    },
+    "MP_BULK_DR_ALL_MINUS_DR_PHYSICAL.json": {
+      "SHA256": "c0de585b5d7a43565194bbc44c1b64d95471f8fbf7ff371c3d02fd60d315e74e",
+      "origin": "Stage19 aggregation, material bootstrap and sensitivity."
+    },
+    "MP_BULK_DR_ALL_MINUS_DR_PHYSICAL_PER_SEED.csv": {
+      "SHA256": "567b85ac6be945427f557e5b2e04e45199739eb7a4263b319def882b218de7e2",
+      "origin": "Formal pair metrics. Per-seed intervals come from the aggregate JSON."
+    },
+    "MP_BULK_MATCHED_ORDER_SUMMARY.json": {
+      "SHA256": "279264377c10dbf17b3ed2a55acbbb5c1c523f65d5d265219ce14662ded0d6f9",
+      "origin": "Committed DR-All and DR-Physical receipt order audit."
+    },
+    "MP_BULK_FOUR_MODEL_PAIRED_COMPARISON.csv": {
+      "SHA256": "ff63c17f8f62cd2b7fdd3bba6826a561d4ec71fcfcee94a949ac7b92723fe6db",
+      "origin": "Prior official Standard/DR/Active-MLP analysis plus the Stage19 aggregate above."
+    },
+    "JARVIS_FE_FINAL500_PER_SEED.csv": {
+      "SHA256": "e0d9d47885bf076790ad3d9d9660675d976c578a70064725434fe9627168ef80",
+      "origin": "Stage15 frozen JARVIS FE Final500 analysis."
+    },
+    "JARVIS_FE_FINAL500_MODEL_SUMMARY.csv": {
+      "SHA256": "228fb928945783766e2acafa1317cbc68f2d4f23346d7e616dbf70215f4f677d",
+      "origin": "Stage15 frozen JARVIS FE Final500 analysis."
+    },
+    "JARVIS_FE_FINAL500_MATERIAL_BOOTSTRAP.csv": {
+      "SHA256": "4d1350c715b5a9bb5ff3431f6ce550d8216a943f8a7927725a1eb5863d173553",
+      "origin": "Stage15 frozen JARVIS FE Final500 analysis."
+    },
+    "JARVIS_FE_FINAL500_PAIRWISE_DIFFERENCES.csv": {
+      "SHA256": "be0e7e3a59293e880598e6c6bbe8bda909868f219c3947d857a81175d66d72eb",
+      "origin": "Stage15 frozen JARVIS FE Final500 analysis."
+    },
+    "JARVIS_FE_FINAL500_HIGH_INFLUENCE_SENSITIVITY.csv": {
+      "SHA256": "a751ae2e899629101be22c2df11d5e2045989bec74eac8f926d670d12b975f50",
+      "origin": "Stage15 frozen JARVIS FE Final500 analysis."
+    },
+    "JARVIS_FE_OVERLAP24_SENSITIVITY.json": {
+      "SHA256": "1c9cc4d1f80f8cfc20e39f38d17b8bb6fca71d00b7f2861b1437709a97a8b459",
+      "origin": "JARVIS FE exact Train/Test overlap sensitivity."
+    },
+    "MP_FE_FINAL500_SUMMARY.csv": {
+      "SHA256": "8697a6effbdda5e678b1500515d374b6abeb9375632bea6eae786473ab97b4f5",
+      "origin": "MP FE Stage0 freeze including failed and unpaired rows."
+    },
+    "jarvis_Standard_minus_DR_summary.json": {
+      "SHA256": "5afd688d3e843161d779a3173383c9a31d886095156078916679ac782b9bb6e0",
+      "origin": "Frozen historical paired analysis or provenance review."
+    },
+    "jarvis_Active_minus_DR_summary.json": {
+      "SHA256": "d31564e56dece915b5f83967d36970fe2a388cb9e7e9e787c970e3afd6b93970",
+      "origin": "Frozen historical paired analysis or provenance review."
+    },
+    "mp_standard_overlap_sensitivity.json": {
+      "SHA256": "246ec82faa18af25030541931ba5c476f52ccc2bb14664b5822458bb8036095d",
+      "origin": "Frozen historical paired analysis or provenance review."
+    },
+    "mp_Standard_minus_DR_summary.json": {
+      "SHA256": "04005eac112899c54c234fb20e5f7b26711aeb6a093c1251cf6c0b530f1784f6",
+      "origin": "Frozen historical paired analysis or provenance review."
+    },
+    "bg_provenance_audit.json": {
+      "SHA256": "97e391cb88f4b3a3914d783efe4ad959c36740a7e73e02cb847b2d0709ef8be1",
+      "origin": "Frozen historical paired analysis or provenance review."
+    },
+    "JARVIS_OPT_FINAL300_AUXILIARY.csv": {
+      "SHA256": "21e22d5d04809a1adc5aa8168c821bb853c22ce3eed53afeebdab78a9c81c182",
+      "origin": "Unchanged independently audited publication source asset."
+    },
+    "JARVIS_OPT_BANDGAP_CONDITIONAL.csv": {
+      "origin": "Verified OPT three-experiment audit UNIFIED_METRICS.csv. Same bytes as prior release.",
+      "SHA256": "26c4a74c292f39e65dc6756f0ae433a0afa4a05ad1e07aa1793f16cb38755232"
+    },
+    "JARVIS_FE_ACTIVEMLP_FINAL500.csv": {
+      "SHA256": "a1ee373060c40f4f9960b5d56a6e13b53ec39a58bd5ed51bc66b89f4cdde9f3b",
+      "origin": "Unchanged independently audited publication source asset."
+    },
+    "MP_JARVIS_LAYER_CONTRASTS.csv": {
+      "SHA256": "278afc5a0f2d0a483aeb9950591126301659390f7be7d4b143a5c04a49c4c2ee",
+      "origin": "Unchanged independently audited publication source asset."
+    },
+    "MP_JARVIS_MATCHED_DISTANCE_CONTRASTS.csv": {
+      "SHA256": "397b72a39c0201373ead032b0828f1214c74641f2cef503f9f48d03d5cc6a74d",
+      "origin": "Unchanged independently audited publication source asset."
+    },
+    "JARVIS_FE_ENVIRONMENT_ASSOCIATIONS.csv": {
+      "SHA256": "79b0a07328c362e1d98be1508e42ba0a5bf1cffb266b2752a8ee06921391ca05",
+      "origin": "Unchanged independently audited publication source asset."
+    },
+    "JARVIS_FE_LARGE_ERROR_SENSITIVITY.csv": {
+      "SHA256": "af0a75223dbfb5754938abe563a5b0cb684db02b2d3ca75fc97afca92caa8a51",
+      "origin": "Unchanged independently audited publication source asset."
+    },
+    "JARVIS_OPT_PAIRED_INFERENCE_SHUFFLE.csv": {
+      "origin": "Verified OPT three-experiment audit SEED_LEVEL_STATISTICS.csv. Within-seed mean and sample SD of five paired inference replicates.",
+      "SHA256": "93e0525c899ceff26f7c311dacb590161aa46dd1f6f66e47cd36c66b440fc222"
+    }
+  },
+  "project_tables": {
+    "PROJECT_FINAL_MODEL_RESULTS.csv": "Frozen task model tables in their native metric units. Where needed, means and ddof=1 SD are derived from the verified per-seed table.",
+    "PROJECT_PAIRED_STATISTICS.csv": "Fixed training-seed effects and formal material-level intervals.",
+    "PROJECT_EXPERIMENT_COVERAGE.csv": "Frozen per-task data locks and audit boundaries."
+  },
+  "stage20_cancellation_source_SHA256": "a888d40ca0a18600b3a06317e841a906c5d81febf9aaa8dae91ce96aed8af6fb",
+  "DR_All_strict_CPU_validation_report_SHA256": "65045a1b0564013b52435acc170467f5ae596d3ec0205927b8c91d3bcc578d3a",
+  "v3_1": {
+    "release": "V3.1 GitHub release candidate (2026-12)",
+    "note": "V2 result_sources entries above retain the V2 hashes for history. Files listed here were updated or added in V3.1; for updated files the V2 SHA256 remains recorded in the result_sources section.",
+    "updated_files": {
+      "results/MP_BULK_PAIRED_COMPARISON.csv": {
+        "SHA256": "54b9a52005a22a137de5bed4b0f172e93326b6e5096fab50b6a86d856d8ca049",
+        "origin": "V3 audit four-contrast paired table (paper Table 6) with win rates/trimmed means."
+      },
+      "results/bg_provenance_audit.json": {
+        "SHA256": "7c59f4e7b9d716dd83c204c411299c4f69fc61cd5c93cdfc33643f1d4e0e766c",
+        "origin": "V3 status update: OPT_STANDARD_V3_VERIFIED_WITH_RECONSTRUCTED_EXPORT_BINDING."
+      },
+      "results/JARVIS_OPT_FINAL300_AUXILIARY.csv": {
+        "SHA256": "9d57bd354ea38860407602c6b62a556eb583d28cb8d90bba6db393071b272242",
+        "origin": "V3 status update: BG_A0 NORMAL_TRAINING_VERIFIED_V3."
+      },
+      "results/PROJECT_FINAL_MODEL_RESULTS.csv": {
+        "SHA256": "834b66744f39731aaa12161dfbc5f4dc0da7ed5d01d54799e4eec75341835d21",
+        "origin": "V3.1 status wording for the OPT rows."
+      },
+      "results/PROJECT_EXPERIMENT_COVERAGE.csv": {
+        "SHA256": "8d677f1b5848d986c45dbc6e27d31ee28d99525b57e986ff0342452b247acc36",
+        "origin": "V3.1 status wording for the OPT row."
+      }
+    },
+    "added_files": {
+      "results/MP_BULK_FIVE_MODEL_SUMMARY.csv": {
+        "SHA256": "4ee0dbc59dde2ba74375cab36f639013a9bae2342424a6da92419e42cd29df9a",
+        "origin": "V3 audit five-model summary (CoupledDR discontinued, no result)."
+      },
+      "verification/output/mp_bulk_recompute.json": {
+        "SHA256": "8a1971cf95e72fdb4e217c6e2cf1f633af89cbbf1992a36b41e1181b4d36d48c",
+        "origin": "V3 audit independent recomputation (bit-level agreement with the paper)."
+      },
+      "splits/jarvis/ids_train_val_test.json": {
+        "SHA256": "4572a078db04801698c3d1f432a95a2f5e02270bffda6ffca3f5a3b40a5584ae",
+        "origin": "Fixed JARVIS FE/OPT split IDs; verified against the pinned raw archive."
+      },
+      "splits/mp_fe/ids_train_val_test.json": {
+        "SHA256": "e0344e180256093b4d0f077fe6b128a5630293839f92dad0f5c31ae64fff8f60",
+        "origin": "Fixed MP FE split IDs; digests equal the frozen split manifest."
+      },
+      "splits/mp_fe/split_manifest.json": {
+        "SHA256": "d33adcc79b1344169acd226353fa346173c0d95fb1772a5b90bf6a6dadfab6b0",
+        "origin": "Frozen MP FE split manifest from the research archive."
+      },
+      "splits/mp_bulk/ids_train_val_test.json": {
+        "SHA256": "e52dd949c916e7f2920175cc91cd781916300a65b4c7b3cb432982f3c8285705",
+        "origin": "MP Bulk partition IDs transcribed from the official fixed pickles (counts + normalization verified to 1e-12)."
+      }
+    }
+  },
+  "github_final_release": {
+    "release": "GitHub Final (2026-12)",
+    "base": "V3.1 GitHub release candidate; all scientific results, splits, seeds, epochs, model structures and evaluation methods unchanged.",
+    "upstream_commit": "9fd30550829b313ff6a1bf819ebe6bcaaeb72b52",
+    "upstream_modifications": {
+      "config.py": "patches/matformer_config.patch",
+      "graphs.py": "patches/matformer_graphs.patch"
+    },
+    "tree_changes": "removed superseded/duplicate historical engines and audit tooling only (see CHANGELOG.md GitHub Final section and CODE_PROVENANCE.csv); no scientific computation, result, split or config was modified.",
+    "checks": {
+      "cpu_fixtures": "PASS (tests/publication_fixtures.py, tests/smoke.py; fresh pinned Python 3.10 env)",
+      "prepare_data_check": "PASS jarvis_fe / jarvis_opt / mp_bulk",
+      "jarvis_fe_projection_build": "PASS",
+      "checkpoint_strict_load": "PASS mp_bulk_DRAll_123 (SHA256 registry match; 3026881 parameters)",
+      "vendor_verify": "PASS (scripts/vendor_matformer.py --verify; original clone and fresh GitHub clone)",
+      "gpu_training_or_test": "NOT_RUN"
+    },
+    "license": "upstream MIT retained (LICENSE, LICENSE.upstream); new research code unlicensed (NOTICE)"
+  }
+}

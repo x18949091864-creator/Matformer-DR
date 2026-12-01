@@ -1,0 +1,14 @@
+{
+  "Stage18": {
+    "status": "COMPLETE",
+    "scope": "Active-MLP capacity controls for JARVIS FE and MP Bulk."
+  },
+  "Stage19": {
+    "status": "COMPLETE",
+    "scope": "MP Bulk DR-All Final500, three seeds, 393 test materials per seed and two verified analysis replays."
+  },
+  "Stage20": {
+    "status": "DISCONTINUED / NOT EVALUATED",
+    "reason": "The native attention multiplier is [E,4,384] before projection and LayerNorm. The existing radial residual is [E,4,128] after both. Frozen operators provide no compatible multiplier at the residual insertion point."
+  }
+}

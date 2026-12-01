@@ -1,0 +1,20 @@
+{
+  "name": "matformer",
+  "conv_layers": 5,
+  "edge_layers": 0,
+  "atom_input_features": 92,
+  "edge_features": 128,
+  "triplet_input_features": 40,
+  "node_features": 128,
+  "fc_layers": 1,
+  "fc_features": 128,
+  "output_features": 1,
+  "node_layer_head": 4,
+  "edge_layer_head": 4,
+  "nn_based": false,
+  "link": "identity",
+  "zero_inflated": false,
+  "use_angle": false,
+  "angle_lattice": false,
+  "classification": false
+}

@@ -1,0 +1,21 @@
+{
+  "source_path": "<ORIGINAL_LINUX_HOST>/<ORIGINAL_DATA_DIR>/megnet/megnet.json",
+  "source_path_note": "The original research-host path was abstracted for the public copy; all hashes, counts and statistics are unchanged from the frozen manifest.",
+  "source_size_bytes": 1590487262,
+  "source_sha256": "b593d29c42ab2cad4e2b5fd284a6106e7e604336522f013227d99635cff8d579",
+  "dataset": "megnet",
+  "target": "e_form",
+  "total_records": 69239,
+  "split_seed": 123,
+  "split_algorithm": "matformer.data.get_id_train_val_test",
+  "n_train": 60000,
+  "n_val": 5000,
+  "n_test": 4239,
+  "train_target_mean": -1.652391764517285,
+  "train_target_std": 1.0732135634599607,
+  "split_sha256": {
+    "id_train": "0a76e01edde8cbadb98b51d46f461a3c413d39da8d22ed79983d37a3cfe07dc9",
+    "id_val": "04a86d9c4463f726985904914618ff5e947c5b9c802fbc9b940b32c0a10f2e20",
+    "id_test": "8e1c42dcc90d6c80a1c0f24200f465bca993181267debccd116b178dbd2ccc21"
+  }
+}

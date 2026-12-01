@@ -1,0 +1,36 @@
+{
+  "source": "MP Bulk Figshare",
+  "official_source": "https://figshare.com/projects/Bulk_and_shear_datasets/165430",
+  "artifacts": {
+    "train": {
+      "name": "bulk_megnet_train.pkl",
+      "SHA256": "a2ab536c7e659745c084dfae44f88c8b341d7768305f4fb632c73a10fd05d72a"
+    },
+    "val": {
+      "name": "bulk_megnet_val.pkl",
+      "SHA256": "bb2ef0895bf17a1e22ded01a21bda33d81ec4f93557bb1ea80bac11e641a7e55"
+    },
+    "test": {
+      "name": "bulk_megnet_test.pkl",
+      "SHA256": "680826542d6228a2327eda27cd41d756019d91cf474bffd559273c5935b62167"
+    }
+  },
+  "counts": [
+    4664,
+    393,
+    393
+  ],
+  "target": "bulk modulus",
+  "unit": "log10(GPa)",
+  "normalization": {
+    "mean": 1.9352313585523846,
+    "std": 0.36424715045168876,
+    "ddof": 0,
+    "count": 4664,
+    "space": "log10(GPa)"
+  },
+  "epochs": 500,
+  "training_steps": 36000,
+  "test_checkpoint": "FINAL_EPOCH500",
+  "split_type": "official fixed pickle membership"
+}

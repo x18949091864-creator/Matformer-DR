@@ -1,0 +1,16 @@
+{
+  "raw_count": 55723,
+  "seed": 123,
+  "counts": [
+    44578,
+    5572,
+    5572
+  ],
+  "ordered_raw_position_SHA256": {
+    "train": "5b45b68af20190bd63c43979ccce114c233480aba3b2e52158904213b28c3b23",
+    "validation": "e3eb3ff1d2d25ef1933667cdd098b164d7ba1d21a5c587e36dd1936a8bd874d8",
+    "test": "8ee6e31a08cccd9e0b1334b403a1513aae52d373329f88dd4c196481588334ab"
+  },
+  "historical_split_SHA256": "899061a5883b4dd6d3f44537fed32bb6a77f67c6f72faac8f47239f34a85f80d",
+  "historical_test_order_SHA256": null
+}

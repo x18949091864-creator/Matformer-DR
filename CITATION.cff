@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Cite the upstream Matformer study for the backbone. The Matformer-DR manuscript is in preparation and has no DOI yet; please fill in the authors and publication data after acceptance. The repository-code field is intentionally omitted until the researchers create the official Matformer-DR GitHub repository."
+title: "Matformer-DR: Selective radial residual message correction for crystal property prediction"
+type: software
+authors:
+  - name: "Matformer-DR research project (author list to be supplied by the authors)"
+preferred-citation:
+  type: unpublished
+  title: "Matformer-DR: Selective radial residual message correction for crystal property prediction"
+  note: "Manuscript prepared for Computational Materials Science. Not yet published; no DOI, volume, pages, year or acceptance status are assigned."
+references:
+  - type: conference-paper
+    title: "Periodic Graph Transformers for Crystal Material Property Prediction"
+    year: 2022
+    authors:
+      - family-names: "Yan"
+        given-names: "Keqiang"
+      - family-names: "Liu"
+        given-names: "Yi"
+      - family-names: "Lin"
+        given-names: "Yuchao"
+      - family-names: "Ji"
+        given-names: "Shuiwang"
+    url: "https://proceedings.neurips.cc/paper_files/paper/2022/hash/6145c70a4a4bf353a31ac5496a72a72d-Abstract-Conference.html"

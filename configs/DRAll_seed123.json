@@ -1,0 +1,271 @@
+{
+  "official_protocol": {
+    "status": "OFFICIAL_DATA_BOUND_PROTOCOL_FROZEN_CPU_VERIFIED",
+    "task": "MP Bulk Modulus",
+    "official_repository": "https://github.com/YKQ98/Matformer",
+    "commit": "9fd30550829b313ff6a1bf819ebe6bcaaeb72b52",
+    "official_archive": "EXTERNAL_ASSET/matformer.zip",
+    "official_archive_SHA256": "9ae485a5f430bbcf6178e98c55fb90c261c2ba52ebf7ed515471c2c714645cad",
+    "training_seeds": [
+      123,
+      42,
+      2025
+    ],
+    "arms": [
+      "Standard",
+      "DR"
+    ],
+    "training_runs_planned": 6,
+    "seeds_frozen_before_results": true,
+    "split": {
+      "counts": {
+        "train": 4664,
+        "validation": 393,
+        "test": 393
+      },
+      "official_membership_verified": true,
+      "mode": "mp_id_list=bulk; read3fixedpicklefiles; bypass get_id_train_val_test",
+      "training_seed_may_change_split": false,
+      "random_repartition_forbidden": true,
+      "ordered_identity_source": "EXTERNAL_ASSET/FULL_DATA_IDENTITY.csv",
+      "ordered_identity_SHA256": "9997c9771011c10e950cca08e63d1c6f3dcd7747c134cbec792df99d3646eda1"
+    },
+    "optimizer": {
+      "status": "RESOLVED_BY_RESEARCHER_SOURCE_PRECEDENCE",
+      "upstream_source": "torch.optim.AdamW",
+      "selected_for_formal_training": "torch.optim.AdamW",
+      "source": "matformer/train_props.py:69 and matformer/train.py:102",
+      "AdamW_defaults": {
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "amsgrad": false
+      },
+      "weight_decay": 1e-05,
+      "weight_decay_groups": "Zero for parameter names containing bias OR bn OR norm;1e-5 otherwise; train.py:83-96",
+      "paper_wording": "Adam",
+      "researcher_latest_decision": "Use fixed upstream actual AdamW",
+      "selected_for_both_arms": true,
+      "resolution_basis": "Explicit researcher decision: fixed9fd30550829b313ff6a1bf819ebe6bcaaeb72b52implementation takes precedence; no model-specific change.",
+      "all_actual_parameters": {
+        "lr": 0.001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 1e-05,
+        "amsgrad": false,
+        "maximize": false,
+        "foreach": null,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "parameter_groups": "Zero decay for names containing bias or bn or norm;1e-5 otherwise",
+        "OneCycle_may_update_beta1": true
+      }
+    },
+    "epochs": 500,
+    "batch_size": 64,
+    "gradient_accumulation_steps": 1,
+    "effective_batch_size": 64,
+    "learning_rate": 0.001,
+    "loss": {
+      "name": "MSE",
+      "space": "training-standardized target",
+      "reduction": "mean"
+    },
+    "scheduler": {
+      "name": "OneCycleLR",
+      "source": "matformer/train.py:250-258,336-339",
+      "max_lr": 0.001,
+      "epochs": 500,
+      "steps_per_epoch_if_verified_split": 72,
+      "total_steps_if_verified_split": 36000,
+      "pct_start": 0.3,
+      "anneal_strategy": "cos",
+      "cycle_momentum": true,
+      "base_momentum": 0.85,
+      "max_momentum": 0.95,
+      "div_factor": 25.0,
+      "final_div_factor": 10000.0,
+      "three_phase": false,
+      "last_epoch": -1,
+      "step_timing": "Events.ITERATION_COMPLETED after optimizer update",
+      "defaults_scope": "current PyTorch2.2.1 public defaults; historical dependency environment not frozen"
+    },
+    "loaders": {
+      "train": {
+        "batch_size": 64,
+        "shuffle": true,
+        "drop_last": true,
+        "declared": 4664,
+        "evaluated_per_epoch": 4608,
+        "tail": 56
+      },
+      "validation": {
+        "batch_size": 64,
+        "shuffle": false,
+        "drop_last": true,
+        "declared": 393,
+        "evaluated": 384,
+        "tail": 9
+      },
+      "test": {
+        "batch_size": 1,
+        "shuffle": false,
+        "drop_last": false,
+        "evaluated": 393
+      },
+      "workers": 10,
+      "worker_source": "train_props.py default; MP FE workers8 branch does NOT apply to Bulk",
+      "pin_memory": false
+    },
+    "normalization": {
+      "source": "data.py:263-265,552-608;graphs.py:57-68",
+      "method": "Mean/std from complete training target before loader drop_last; numpy std ddof0",
+      "official_values": {
+        "mean": 1.9352313585523846,
+        "std": 0.36424715045168876,
+        "ddof": 0,
+        "count": 4664,
+        "space": "log10(GPa)"
+      },
+      "same_stats_for_all_seeds_and_arms": true,
+      "do_not_reapply_log_to_pretransformed_labels": true,
+      "exact_float_rule": "Original Dataset: labels=torch.tensor(raw).type(FloatTensor); (labels-mean_train)/std_train; Python training float64 moments with tensor float32 expression"
+    },
+    "target": {
+      "name": "bulk modulus",
+      "reported_metric": "MAE log(GPa)",
+      "official_log_base_and_preprocessing": "Provided fixed official labels in log10(GPa); no relog/round/replace",
+      "candidate_empirical_log_base": 10,
+      "candidate_inverse_labels_integer_GPa": true,
+      "label_version_equals_local_raw_MP_archive": false,
+      "never_replace_candidate_targets_with_raw_archive_values": true,
+      "independent_mirror_agreement": "All3publisher-downloaded files byte-equal SFTGNN and mirror; primary project origin affirmed by researcher",
+      "label145_status": "Retained unexplained differences vs a separate MP raw archive, not corrections to official labels"
+    },
+    "graph": {
+      "source": "official_source_snapshot/matformer/graphs.py",
+      "neighbor_strategy": "k-nearest radius with12th nearest and all ties",
+      "cutoff_initial": 8.0,
+      "max_neighbors": 12,
+      "use_canonize": true,
+      "use_lattice": true,
+      "use_angle": false,
+      "pyg_input": true,
+      "physical_edge_provenance_for_Bulk_DR": "FULL5450_DATA_GRAPH_AUDIT_PASS; Standard/DR same bitwise original builder cache; neighbor-only1 active, lattice-only2 and mixed3 inactive branch; no backbone edges removed",
+      "actual_Jarvis_lattice_round_decimals": 5,
+      "official_recursion_drops_lattice_flag": "Preserved; do not fix original behavior",
+      "gate_rule": "origin==1 only; mixed3 and lattice-only2 remain in backbone but have no DR branch"
+    },
+    "model": {
+      "Standard": {
+        "parameters": 2880641,
+        "conv_layers": 5,
+        "node_features": 128,
+        "heads": 4,
+        "atom_features": 92,
+        "edge_features": 128,
+        "RBF_vmin": 0,
+        "RBF_vmax": 8,
+        "readout": "mean pooling",
+        "active_MLP": false
+      },
+      "DR": {
+        "parameters": 3026881,
+        "existing_variant": "A2-Dense-Radial-Control",
+        "message_branch": "Linear385to32 -> SiLU -> Linear32to512; zero output initialization; eligible physical-edge gate; add to same edge message before aggregation",
+        "direct_scalar_column": "zeros in actual frozen dense implementation; learned edge embedding remains part of residual input",
+        "new_architecture_allowed": false
+      }
+    },
+    "checkpoint": {
+      "epoch_checkpoints": "Original Ignite saves model,optimizer,scheduler,trainer;2rolling",
+      "validation_best": "5best model snapshots scored by neg_mae",
+      "post_training_Test_model": "Current net after500; no Best reload in train.py:497-594",
+      "test_only_source": "Hard-coded /your_model_path.pt placeholder; not a ready evaluation interface",
+      "selection_conflict_note": "Do not assume Best merely because best snapshots exist; formal selection binding requires reviewed wrapper",
+      "formal_test_selection": "FINAL_EPOCH500 only; exact original train_dgl after training has no Best reload",
+      "validation_best_selection": "Exact Ignite top5 score=-ValidationMAE on original384sample Val; strict ties; audited against Ignite Checkpoint",
+      "resume": "Explicit own-run latest committed full state, model strict loading, AdamW/OneCycleLR/trainer/RNG, boundary replay; never a CPU fixture",
+      "initial_state": "Save post-DeterministicEngine initialization model/optimizer/scheduler/engine_seed/full RNG before first batch; supports explicit initial checkpoint when no epoch committed"
+    },
+    "precision": {
+      "dtype": "float32",
+      "AMP": "No AMP path in official trainer call",
+      "gradient_clipping": "No clipping in official train.py",
+      "TF32": "Not explicitly pinned in official source",
+      "deterministic": "Ignite deterministic trainer plus ignite.utils.manual_seed; exact full historical CUDA behavior not evidenced"
+    },
+    "formal_training_allowed": "RESEARCHER_MANUAL_ONLY_AFTER_RUNTIME_GPU_GUARDS",
+    "previous_lock": "EXTERNAL_ASSET/STANDARD_MATFORMER_PROTOCOL_LOCK.json",
+    "previous_lock_SHA256": "c8430a61dc133833271f0a7b21f081c7147fea9928d340dd5574fcf186593cf4",
+    "GPU_authorized_this_task": false,
+    "numeric_metric": "Primary MAE: float32 normalized target/prediction .tolist ->sklearn float64 MAE *train_std. RMSE same normalization. Original raw64-label MAE exported only separately as auxiliary.",
+    "preserved_evaluation_cadence": "Validation every epoch; extra shuffled training-evaluator every20epochs, including its RNG consumption",
+    "manual_only": {
+      "jobs": 6,
+      "automatic_queue": false,
+      "automatic_Test": false,
+      "automatic_successor": false,
+      "GPU_selection": "Explicit physical index AND UUID for each user invocation; occupied device rejects immediately",
+      "automatic_resume_or_retry": false
+    },
+    "DR_initializer": "Frozen pilot first residual matrix initialization seed20261021 with CPU RNG restoration; zero second output layer; global training seeds123,42,2025. No new residual design/scalar geometry encoding.",
+    "frozen_model_config": {
+      "name": "matformer",
+      "conv_layers": 5,
+      "edge_layers": 0,
+      "atom_input_features": 92,
+      "edge_features": 128,
+      "triplet_input_features": 40,
+      "node_features": 128,
+      "fc_layers": 1,
+      "fc_features": 128,
+      "output_features": 1,
+      "node_layer_head": 4,
+      "edge_layer_head": 4,
+      "nn_based": false,
+      "link": "identity",
+      "zero_inflated": false,
+      "use_angle": false,
+      "angle_lattice": false,
+      "classification": false
+    },
+    "software": {
+      "torch": "2.2.1+cu121",
+      "torch-geometric": "2.5.2",
+      "torch-scatter": "2.1.2+pt22cu121",
+      "pytorch-ignite": "0.4.13",
+      "jarvis-tools": "2022.9.16",
+      "numpy": "1.26.4",
+      "scikit-learn": "1.7.2",
+      "pydantic": "1.10.15"
+    }
+  },
+  "arm": "DRAll",
+  "seed": 123,
+  "epochs": 500,
+  "batch_size": 64,
+  "accumulation": 1,
+  "learning_rate": 0.001,
+  "weight_decay": 1e-05,
+  "optimizer": "AdamW",
+  "loss": "MSE",
+  "scheduler": "OneCycleLR",
+  "workers": 10,
+  "normalization": {
+    "mean": 1.9352313585523846,
+    "std": 0.36424715045168876,
+    "ddof": 0,
+    "count": 4664,
+    "space": "log10(GPa)"
+  },
+  "parameters": 3026881,
+  "selection": "FINAL_EPOCH500",
+  "validation_best_saved_separately": true
+}

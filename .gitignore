@@ -1,0 +1,27 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.venv/
+venv/
+outputs/
+runs/
+data/
+cache/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.parquet
+*.log
+*.partial
+*.zip
+
+# Local publication workflow inputs and artifacts
+/prepared/
+/raw/
+/runs/
+*.pt
+*.pth
+*.pkl
+*.jsonl.gz

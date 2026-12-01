@@ -1,0 +1,10 @@
+{
+  "matched_epoch_counts": {
+    "123": 500,
+    "42": 500,
+    "2025": 500
+  },
+  "evaluated_seed_epoch_count": 1500,
+  "source": "Actual order hashes from committed epoch receipts over 4608 train rows used per epoch. The private evidence records both receipt hashes.",
+  "private_epoch_evidence_SHA256": "279264377c10dbf17b3ed2a55acbbb5c1c523f65d5d265219ce14662ded0d6f9"
+}

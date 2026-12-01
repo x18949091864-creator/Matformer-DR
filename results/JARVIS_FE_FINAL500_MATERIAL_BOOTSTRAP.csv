@@ -1,0 +1,33 @@
+control,metric,seed,effect_control_minus_DR,CI95_low,CI95_high,replicates,random_seed,clusters,interval,training_seed_population_significance
+Standard Matformer,MAE,123,0.0006187805972143745,-0.00024034071113872442,0.0014756113479189666,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Standard Matformer,MAE,42,0.0007392321582812625,-0.00024718816183958467,0.0016952686196504442,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Standard Matformer,MAE,3407,0.0003343373813334827,-0.0004783371653363954,0.0011596378461482227,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Standard Matformer,MAE,THREE_SEED_MEAN,0.0005641167122763663,-3.82746099647936e-05,0.0011589195073343,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Standard Matformer,RMSE,123,0.0012247425979436122,-0.00268770917927537,0.005122085638177559,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Standard Matformer,RMSE,42,0.0013208658516296878,-0.004260178823521969,0.0062612530139538585,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Standard Matformer,RMSE,3407,-0.00025515041918185155,-0.004063052596809917,0.0035793922089738055,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Standard Matformer,RMSE,THREE_SEED_MEAN,0.0007634860101304736,-0.002587713532684807,0.0038884286765324995,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+EP,MAE,123,0.0011910410796078033,0.00036754133645575706,0.0020099125089924653,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+EP,MAE,42,0.0012567251134597349,0.00027229953672320444,0.0022403385584004966,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+EP,MAE,3407,0.0005554619621932697,-0.0004371736669113184,0.001478392641259746,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+EP,MAE,THREE_SEED_MEAN,0.001001076051753598,0.0003815798428494831,0.0016113321368072609,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+EP,RMSE,123,0.0029920749374808125,-0.0010396232768859627,0.007568726137538983,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+EP,RMSE,42,0.0009258533258114099,-0.004801660079915572,0.005994154976733333,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+EP,RMSE,3407,-0.0028420480925994834,-0.011081274226516506,0.0032385630911552325,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+EP,RMSE,THREE_SEED_MEAN,0.00035862672356425096,-0.003289262584286417,0.0036972277564030396,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Mask,MAE,123,0.000864884357861466,3.8730875552685465e-05,0.0017083951942121745,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Mask,MAE,42,0.0011672970431219135,0.00021255379718571768,0.002101464097439468,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Mask,MAE,3407,1.4906253562839422e-05,-0.0009375152059538541,0.000926440166496798,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Mask,MAE,THREE_SEED_MEAN,0.0006823625515154016,6.70244224165339e-05,0.0012720102783790278,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Mask,RMSE,123,0.0027590313522737053,-0.002534021406933981,0.009768610245037251,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Mask,RMSE,42,0.0018683731209400561,-0.0037110333968537355,0.00674176517967488,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Mask,RMSE,3407,-0.0022925571568413045,-0.01053743809700373,0.0037541613910315676,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+Mask,RMSE,THREE_SEED_MEAN,0.0007782824387908144,-0.002124332708189267,0.003435400008042116,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+TRAIN_SHUFFLE,MAE,123,0.0007864846892888661,-8.179564318186501e-05,0.0016637526338910997,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+TRAIN_SHUFFLE,MAE,42,0.0007328611770316268,-0.00013921833225782055,0.001596285179873655,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+TRAIN_SHUFFLE,MAE,3407,0.0007299010106376694,-4.214608805990869e-05,0.0014912340471864767,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+TRAIN_SHUFFLE,MAE,THREE_SEED_MEAN,0.0007497489589860518,0.0002122095755469294,0.0012904736907959275,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+TRAIN_SHUFFLE,RMSE,123,0.004325924643831983,-0.0013791369566366752,0.011384118214424557,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+TRAIN_SHUFFLE,RMSE,42,0.0008764880544690767,-0.0039349953059649,0.004910459927252196,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+TRAIN_SHUFFLE,RMSE,3407,0.0012366547679355105,-0.0017254943366913523,0.004118992351913978,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False
+TRAIN_SHUFFLE,RMSE,THREE_SEED_MEAN,0.002146355822078852,-0.00039385403819126874,0.004677063108594599,10000,150202611,5572,Percentile material-cluster bootstrap conditional on current trained models,False

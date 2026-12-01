@@ -1,0 +1,84 @@
+--- matformer/graphs.py
++++ matformer/graphs.py
+@@ -346,6 +346,59 @@
+ 
+     return u, v, dist_target
+ 
++
++def compute_env_attr(num_nodes, u, v, r):
++    """
++    Compute node-level local environment descriptors.
++
++    env_attr:
++        [
++            knn_degree,
++            mean_neighbor_distance,
++            std_neighbor_distance,
++            min_neighbor_distance,
++            max_neighbor_distance
++        ]
++    """
++
++    distances = torch.norm(r, dim=1)
++
++    env = []
++
++    for i in range(num_nodes):
++
++        mask = (u == i)
++
++        d = distances[mask]
++
++        if d.numel() == 0:
++            env.append(
++                [
++                    0.0,
++                    0.0,
++                    0.0,
++                    0.0,
++                    0.0,
++                ]
++            )
++        else:
++            env.append(
++                [
++                    float(d.numel()),
++                    float(d.mean()),
++                    float(d.std()) if d.numel() > 1 else 0.0,
++                    float(d.min()),
++                    float(d.max()),
++                ]
++            )
++
++    return torch.tensor(
++        env,
++        dtype=torch.float32
++    )
++
++
++
+ def build_undirected_edgedata(
+     atoms=None,
+     edges={},
+@@ -461,7 +514,20 @@
+             torch.get_default_dtype()
+         )
+         edge_index = torch.cat((u.unsqueeze(0), v.unsqueeze(0)), dim=0).long()
+-        g = Data(x=node_features, edge_index=edge_index, edge_attr=r)
++
++        env_attr = compute_env_attr(
++            num_nodes=len(atoms.elements),
++            u=u,
++            v=v,
++            r=r,
++        )
++
++        g = Data(
++            x=node_features,
++            edge_index=edge_index,
++            edge_attr=r,
++            env_attr=env_attr,
++        )
+ 
+         if compute_line_graph:
+             linegraph_trans = LineGraph(force_directed=True)

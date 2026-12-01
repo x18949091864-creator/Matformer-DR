@@ -1,0 +1,141 @@
+{
+  "unit": "log10(GPa)",
+  "seeds": [
+    123,
+    42,
+    2025
+  ],
+  "seed_count": 3,
+  "materials": 393,
+  "structure_clusters": 393,
+  "MAE": {
+    "DR-All": {
+      "mean": 0.04257927054422898,
+      "sample_std_ddof1": 0.0016864630777683725
+    },
+    "DR-Physical": {
+      "mean": 0.0387284844238194,
+      "sample_std_ddof1": 0.0015734495585190827
+    }
+  },
+  "mean_improvement": 0.003850786120409599,
+  "relative_improvement_percent": 9.043804816734982,
+  "overall_material_cluster_CI95": [
+    0.0018343893738930017,
+    0.006106620945846203
+  ],
+  "per_seed_CI95": {
+    "123": [
+      0.0010389455816136514,
+      0.006497667727575947
+    ],
+    "42": [
+      0.0008637876101034674,
+      0.006869575797718981
+    ],
+    "2025": [
+      0.0003258959374806952,
+      0.008673781853246736
+    ]
+  },
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261122,
+  "inference_limit": "Material-cluster uncertainty conditional on three fixed trained seeds; not a training-seed population significance test. Same crystal across seeds never independently resampled.",
+  "distribution": {
+    "improvement_quantiles": [
+      -0.1232670565058138,
+      -0.0323887568195944,
+      -0.00800685345974003,
+      0.0005151109630833067,
+      0.010493144230449647,
+      0.05196354766800251,
+      0.6458151702238315
+    ]
+  },
+  "outlier_sensitivity": [
+    {
+      "excluded_largest_absolute_improvement": 0,
+      "remaining": 393,
+      "mean_improvement": 0.0038507861204095995
+    },
+    {
+      "excluded_largest_absolute_improvement": 1,
+      "remaining": 392,
+      "mean_improvement": 0.003300206336579092
+    },
+    {
+      "excluded_largest_absolute_improvement": 5,
+      "remaining": 388,
+      "mean_improvement": 0.0023701755981738785
+    },
+    {
+      "excluded_largest_absolute_improvement": 10,
+      "remaining": 383,
+      "mean_improvement": 0.0016106283960753158
+    },
+    {
+      "excluded_largest_absolute_improvement": 20,
+      "remaining": 373,
+      "mean_improvement": 0.0013839235325865114
+    }
+  ],
+  "high_error_sensitivity": [
+    {
+      "excluded_highest_mean_error": 0,
+      "remaining": 393,
+      "mean_improvement": 0.0038507861204095987
+    },
+    {
+      "excluded_highest_mean_error": 1,
+      "remaining": 392,
+      "mean_improvement": 0.0034971854954657633
+    },
+    {
+      "excluded_highest_mean_error": 5,
+      "remaining": 388,
+      "mean_improvement": 0.003098813855014103
+    },
+    {
+      "excluded_highest_mean_error": 10,
+      "remaining": 383,
+      "mean_improvement": 0.002374561853861498
+    },
+    {
+      "excluded_highest_mean_error": 20,
+      "remaining": 373,
+      "mean_improvement": 0.001987309642992202
+    }
+  ],
+  "RMSE": {
+    "Standard": {
+      "mean": 0.07828955670554805,
+      "sample_std_ddof1": 0.006187939248940722
+    },
+    "DR": {
+      "mean": 0.06718122390611549,
+      "sample_std_ddof1": 0.0011324294969069898
+    }
+  },
+  "AE_quantiles": {
+    "Standard": [
+      7.164571264329987e-06,
+      0.001477788622270193,
+      0.007294434546201472,
+      0.019633888791468955,
+      0.05207641490424633,
+      0.15075701601260033,
+      0.6682455431555225
+    ],
+    "DR": [
+      4.989146898615246e-05,
+      0.0014126102921193267,
+      0.008238345099454935,
+      0.019366112940464624,
+      0.045411322811150207,
+      0.1315301150339662,
+      0.47294394403956486
+    ]
+  },
+  "delta": "DR-All minus DR-Physical",
+  "formal_analysis_source_SHA256": "c0de585b5d7a43565194bbc44c1b64d95471f8fbf7ff371c3d02fd60d315e74e"
+}

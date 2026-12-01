@@ -1,0 +1,104 @@
+{
+  "source": "JARVIS-DFT 3D 2021",
+  "official_source": "https://figshare.com/ndownloader/files/29204826",
+  "artifacts": {
+    "archive": {
+      "name": "jdft_3d-8-18-2021.json.zip",
+      "SHA256": "03e5af365067117d97c73b83fc74b86f79cdba4cc592b346f5aa2209a24c3925"
+    },
+    "split": {
+      "name": "split_manifest.json",
+      "SHA256": "b806197f9cb74fbd952d8b2d80feb3095efa60619ece3aee683666ab3e15bd59"
+    },
+    "metadata": {
+      "name": "prepared.json",
+      "SHA256": "0a869161f5c5637930b12a2df8cf3a09a14cdb15d23d1294817183c25b6180b7"
+    },
+    "test_order": {
+      "name": "FROZEN_TEST_IDENTITY.csv",
+      "SHA256": "05d85700d0276eb43e6f383653081a2e085af8132f3ca12467b63ff6e7e7704c"
+    }
+  },
+  "counts": [
+    44578,
+    5572,
+    5572
+  ],
+  "target": "formation_energy_peratom",
+  "unit": "eV/atom",
+  "normalization": {
+    "mean": -0.8317226277536003,
+    "std": 1.0806481441617926,
+    "ddof": 0
+  },
+  "actual_baseline_config": {
+    "version": "NA",
+    "dataset": "dft_3d",
+    "target": "formation_energy_peratom",
+    "atom_features": "cgcnn",
+    "neighbor_strategy": "k-nearest",
+    "id_tag": "jid",
+    "random_seed": 123,
+    "classification_threshold": null,
+    "n_val": null,
+    "n_test": null,
+    "n_train": null,
+    "train_ratio": 0.8,
+    "val_ratio": 0.1,
+    "test_ratio": 0.1,
+    "target_multiplication_factor": null,
+    "epochs": 500,
+    "batch_size": 64,
+    "weight_decay": 1e-05,
+    "learning_rate": 0.001,
+    "filename": "sample",
+    "warmup_steps": 2000,
+    "criterion": "mse",
+    "optimizer": "adamw",
+    "scheduler": "onecycle",
+    "pin_memory": false,
+    "save_dataloader": false,
+    "write_checkpoint": true,
+    "write_predictions": true,
+    "store_outputs": true,
+    "progress": true,
+    "log_tensorboard": false,
+    "standard_scalar_and_pca": false,
+    "use_canonize": true,
+    "num_workers": 10,
+    "cutoff": 8.0,
+    "max_neighbors": 12,
+    "keep_data_order": false,
+    "distributed": false,
+    "n_early_stopping": null,
+    "output_dir": "./matformer_jarvis_formation_energy",
+    "matrix_input": false,
+    "pyg_input": true,
+    "use_lattice": true,
+    "use_angle": false,
+    "model": {
+      "name": "matformer",
+      "conv_layers": 5,
+      "edge_layers": 0,
+      "atom_input_features": 92,
+      "edge_features": 128,
+      "triplet_input_features": 40,
+      "node_features": 128,
+      "fc_layers": 1,
+      "fc_features": 128,
+      "output_features": 1,
+      "node_layer_head": 4,
+      "edge_layer_head": 4,
+      "nn_based": false,
+      "link": "identity",
+      "zero_inflated": false,
+      "use_angle": false,
+      "angle_lattice": false,
+      "classification": false
+    }
+  },
+  "epochs": 500,
+  "training_steps": 348000,
+  "test_checkpoint": "FINAL_EPOCH500",
+  "split_type": "frozen historical positional rows; clean historical comparator manifests required"
+}

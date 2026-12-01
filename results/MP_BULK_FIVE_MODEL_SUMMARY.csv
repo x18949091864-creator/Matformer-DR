@@ -1,0 +1,6 @@
+arm,status,MAE_mean,MAE_SD,RMSE_mean,RMSE_SD,R2_mean,R2_SD,parameters,seeds,unit,selection,evidence_tier,source
+Standard,VERIFIED,0.043749487162344385,0.0013061384751168633,0.080499707554378,0.0019828725087069144,0.950878,0.002405,2880641,"123,42,2025",log10(GPa),FINAL_EPOCH500,B_archived_per_material_AE,MP Bulk Standard run archives (Linux-hosted; SHA-pinned local copies of the paired per-material AE CSVs)
+ActiveMLP,VERIFIED,0.043364746069712946,0.0015424747309355845,0.07667267821084321,0.003115090321130012,0.955406,0.003591,3026942,"123,42,2025",log10(GPa),FINAL_EPOCH500,A_raw_predictions_recomputed,MP Bulk Active-MLP research tree (local per-seed predictions.csv)
+DRAll,VERIFIED,0.04257927054422899,0.0016864630777683695,0.07828955670554805,0.006187939248940722,0.953364,0.007504,3026881,"123,42,2025",log10(GPa),FINAL_EPOCH500,A_raw_predictions_recomputed,MP Bulk core-ablations research tree (local per-seed predictions.csv)
+DR,VERIFIED,0.03872848442381938,0.0015734495585190867,0.06718122390611549,0.001132429496906988,0.965795,0.001157,3026881,"123,42,2025",log10(GPa),FINAL_EPOCH500,B_archived_per_material_AE,MP Bulk DR run archives (Linux-hosted; SHA-pinned local copies of the paired per-material AE CSVs)
+CoupledDR,DISCONTINUED_NOT_EVALUATED,,,,,,,,,,Stage20 direct-attention coupling study; discontinued, not part of the paper

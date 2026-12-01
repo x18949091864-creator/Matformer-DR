@@ -1,0 +1,5 @@
+control,all_materials_mean_effect,top1percent_removed_mean_effect,removed_count,rule
+Standard Matformer,0.0005641167122763759,0.00034322913264342095,56,"Remove largest absolute per-material seed-mean paired error differences; descriptive sensitivity, primary unchanged"
+EP,0.001001076051753603,0.0008200952154201865,56,"Remove largest absolute per-material seed-mean paired error differences; descriptive sensitivity, primary unchanged"
+Mask,0.0006823625515154061,0.0006320781276169579,56,"Remove largest absolute per-material seed-mean paired error differences; descriptive sensitivity, primary unchanged"
+TRAIN_SHUFFLE,0.0007497489589860531,0.0004444555099031016,56,"Remove largest absolute per-material seed-mean paired error differences; descriptive sensitivity, primary unchanged"

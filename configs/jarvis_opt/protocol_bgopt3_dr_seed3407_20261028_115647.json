@@ -1,0 +1,1559 @@
+{
+  "protocol": {
+    "target": "optb88vdw_bandgap",
+    "units": "eV",
+    "arm": "dr",
+    "seed": 3407,
+    "training_seed": 3407,
+    "split_seed": 123,
+    "group_id": "bgopt3_dr_seed3407",
+    "epochs": 300,
+    "batch_size": 64,
+    "learning_rate": 0.0008,
+    "weight_decay": 1e-05,
+    "optimizer": "adamw",
+    "scheduler": "onecycle",
+    "pct_start": 0.3,
+    "loss": "normalized_mse",
+    "steps_per_epoch": 696,
+    "total_steps": 208800,
+    "train": 44578,
+    "validation": 5572,
+    "drop_last": true,
+    "validation_drop_last": true,
+    "validation_selection_records": 5568,
+    "test_records": 5572,
+    "test_batch_size": 1,
+    "test_drop_last": false,
+    "formal_Test_checkpoint": "FINAL_EPOCH300_ONLY",
+    "workers": 10,
+    "shuffle": "actual Ignite ReproducibleBatchSampler/RandomSampler; generator=None",
+    "engine_seed": 688056806,
+    "engine_class": "ignite.engine.deterministic.DeterministicEngine",
+    "train_evaluation_period": 20,
+    "data_policy": "original_matformer_positional_rows_seed123_v1",
+    "cache_sha256": "968046ff450c2f51628771b941bce1355bfd468645b00214696fc70e1fe0ea22",
+    "split_sha256": "899061a5883b4dd6d3f44537fed32bb6a77f67c6f72faac8f47239f34a85f80d",
+    "task_labels_sha256": "22ac9b6870188429e16bc9d98a2352a15b38a4b06d49a3d9912c8b1727df7a57",
+    "normalization": {
+      "mean": 0.6863698909776121,
+      "std": 1.4048276150545387,
+      "ddof": 0,
+      "count": 44578,
+      "source": "train_only"
+    },
+    "task_data_sha256": "66b6e58ab8816e13ece612fd4834f85adb9c2fd397b53d7d46a964e8a78348ad",
+    "original_OPT_protocol_sha256": "239c9fa711d92a6b81d8b54f1d0edd1289c89e6e549286ac47de1205b60ddbb6",
+    "original_baseline_config": {
+      "version": "9fd30550829b313ff6a1bf819ebe6bcaaeb72b52",
+      "dataset": "dft_3d",
+      "target": "optb88vdw_bandgap",
+      "atom_features": "cgcnn",
+      "neighbor_strategy": "k-nearest",
+      "id_tag": "jid",
+      "random_seed": 123,
+      "classification_threshold": null,
+      "n_val": null,
+      "n_test": null,
+      "n_train": null,
+      "train_ratio": 0.8,
+      "val_ratio": 0.1,
+      "test_ratio": 0.1,
+      "target_multiplication_factor": null,
+      "epochs": 300,
+      "batch_size": 64,
+      "weight_decay": 1e-05,
+      "learning_rate": 0.0008,
+      "filename": "sample",
+      "warmup_steps": 2000,
+      "criterion": "mse",
+      "optimizer": "adamw",
+      "scheduler": "onecycle",
+      "pin_memory": false,
+      "save_dataloader": false,
+      "write_checkpoint": true,
+      "write_predictions": true,
+      "store_outputs": true,
+      "progress": true,
+      "log_tensorboard": false,
+      "standard_scalar_and_pca": false,
+      "use_canonize": true,
+      "num_workers": 10,
+      "cutoff": 8.0,
+      "max_neighbors": 12,
+      "keep_data_order": false,
+      "distributed": false,
+      "n_early_stopping": null,
+      "output_dir": "@workspace/ppaic_s1_pilot/bandgap_opt_300_runs",
+      "matrix_input": false,
+      "pyg_input": true,
+      "use_lattice": true,
+      "use_angle": false,
+      "model": {
+        "name": "matformer",
+        "conv_layers": 5,
+        "edge_layers": 0,
+        "atom_input_features": 92,
+        "edge_features": 128,
+        "triplet_input_features": 40,
+        "node_features": 128,
+        "fc_layers": 1,
+        "fc_features": 128,
+        "output_features": 1,
+        "node_layer_head": 4,
+        "edge_layer_head": 4,
+        "nn_based": false,
+        "link": "identity",
+        "zero_inflated": false,
+        "use_angle": false,
+        "angle_lattice": false,
+        "classification": false
+      }
+    },
+    "device": "cuda:0",
+    "cuda_visible_devices": "@explicit_gpu_uuid",
+    "checkpoint_storage": "rolling_best_snapshot_no_val_predictions_v3",
+    "scope": "BANDGAP_OPT_IGNITE_300",
+    "initial_model_sha256": "bb32b5745262a6304960fde431a6804eb16386a2eb044449a9777fa88358b369",
+    "model_state_spec": {
+      "backbone.atom_embedding.weight": [
+        [
+          128,
+          92
+        ],
+        "torch.float32"
+      ],
+      "backbone.atom_embedding.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.rbf.0.centers": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.rbf.1.weight": [
+        [
+          128,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.rbf.1.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.rbf.3.weight": [
+        [
+          128,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.rbf.3.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.edge_init.0.weight": [
+        [
+          128,
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.edge_init.0.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.edge_init.2.weight": [
+        [
+          128,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.edge_init.2.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.angle_init_layers.0.weight": [
+        [
+          128,
+          120
+        ],
+        "torch.float32"
+      ],
+      "backbone.angle_init_layers.0.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.angle_init_layers.2.weight": [
+        [
+          128,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.angle_init_layers.2.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_key.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_key.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_query.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_query.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_value.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_value.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_edge.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_skip.weight": [
+        [
+          128,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_skip.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_concate.weight": [
+        [
+          128,
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_concate.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_msg_update.weight": [
+        [
+          384,
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.lin_msg_update.bias": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.msg_layer.0.weight": [
+        [
+          128,
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.msg_layer.0.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.msg_layer.1.weight": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.msg_layer.1.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.bn.weight": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.bn.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.bn.running_mean": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.bn.running_var": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.bn.num_batches_tracked": [
+        [],
+        "torch.int64"
+      ],
+      "backbone.att_layers.0.layer_norm.weight": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.layer_norm.bias": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.geometry_residual.0.weight": [
+        [
+          32,
+          385
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.geometry_residual.0.bias": [
+        [
+          32
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.geometry_residual.2.weight": [
+        [
+          512,
+          32
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.0.geometry_residual.2.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_key.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_key.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_query.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_query.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_value.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_value.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_edge.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_skip.weight": [
+        [
+          128,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_skip.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_concate.weight": [
+        [
+          128,
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_concate.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_msg_update.weight": [
+        [
+          384,
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.lin_msg_update.bias": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.msg_layer.0.weight": [
+        [
+          128,
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.msg_layer.0.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.msg_layer.1.weight": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.msg_layer.1.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.bn.weight": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.bn.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.bn.running_mean": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.bn.running_var": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.bn.num_batches_tracked": [
+        [],
+        "torch.int64"
+      ],
+      "backbone.att_layers.1.layer_norm.weight": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.layer_norm.bias": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.geometry_residual.0.weight": [
+        [
+          32,
+          385
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.geometry_residual.0.bias": [
+        [
+          32
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.geometry_residual.2.weight": [
+        [
+          512,
+          32
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.1.geometry_residual.2.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_key.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_key.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_query.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_query.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_value.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_value.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_edge.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_skip.weight": [
+        [
+          128,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_skip.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_concate.weight": [
+        [
+          128,
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_concate.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_msg_update.weight": [
+        [
+          384,
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.lin_msg_update.bias": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.msg_layer.0.weight": [
+        [
+          128,
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.msg_layer.0.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.msg_layer.1.weight": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.msg_layer.1.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.bn.weight": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.bn.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.bn.running_mean": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.bn.running_var": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.bn.num_batches_tracked": [
+        [],
+        "torch.int64"
+      ],
+      "backbone.att_layers.2.layer_norm.weight": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.layer_norm.bias": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.geometry_residual.0.weight": [
+        [
+          32,
+          385
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.geometry_residual.0.bias": [
+        [
+          32
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.geometry_residual.2.weight": [
+        [
+          512,
+          32
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.2.geometry_residual.2.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_key.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_key.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_query.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_query.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_value.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_value.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_edge.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_skip.weight": [
+        [
+          128,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_skip.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_concate.weight": [
+        [
+          128,
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_concate.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_msg_update.weight": [
+        [
+          384,
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.lin_msg_update.bias": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.msg_layer.0.weight": [
+        [
+          128,
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.msg_layer.0.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.msg_layer.1.weight": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.msg_layer.1.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.bn.weight": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.bn.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.bn.running_mean": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.bn.running_var": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.bn.num_batches_tracked": [
+        [],
+        "torch.int64"
+      ],
+      "backbone.att_layers.3.layer_norm.weight": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.layer_norm.bias": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.geometry_residual.0.weight": [
+        [
+          32,
+          385
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.geometry_residual.0.bias": [
+        [
+          32
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.geometry_residual.2.weight": [
+        [
+          512,
+          32
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.3.geometry_residual.2.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_key.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_key.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_query.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_query.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_value.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_value.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_edge.weight": [
+        [
+          512,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_skip.weight": [
+        [
+          128,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_skip.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_concate.weight": [
+        [
+          128,
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_concate.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_msg_update.weight": [
+        [
+          384,
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.lin_msg_update.bias": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.msg_layer.0.weight": [
+        [
+          128,
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.msg_layer.0.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.msg_layer.1.weight": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.msg_layer.1.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.bn.weight": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.bn.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.bn.running_mean": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.bn.running_var": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.bn.num_batches_tracked": [
+        [],
+        "torch.int64"
+      ],
+      "backbone.att_layers.4.layer_norm.weight": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.layer_norm.bias": [
+        [
+          384
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.geometry_residual.0.weight": [
+        [
+          32,
+          385
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.geometry_residual.0.bias": [
+        [
+          32
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.geometry_residual.2.weight": [
+        [
+          512,
+          32
+        ],
+        "torch.float32"
+      ],
+      "backbone.att_layers.4.geometry_residual.2.bias": [
+        [
+          512
+        ],
+        "torch.float32"
+      ],
+      "backbone.fc.0.weight": [
+        [
+          128,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.fc.0.bias": [
+        [
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.fc_out.weight": [
+        [
+          1,
+          128
+        ],
+        "torch.float32"
+      ],
+      "backbone.fc_out.bias": [
+        [
+          1
+        ],
+        "torch.float32"
+      ]
+    },
+    "optimizer_parameter_names": [
+      [
+        "backbone.atom_embedding.weight",
+        "backbone.rbf.1.weight",
+        "backbone.rbf.3.weight",
+        "backbone.edge_init.0.weight",
+        "backbone.edge_init.2.weight",
+        "backbone.angle_init_layers.0.weight",
+        "backbone.angle_init_layers.2.weight",
+        "backbone.att_layers.0.lin_key.weight",
+        "backbone.att_layers.0.lin_query.weight",
+        "backbone.att_layers.0.lin_value.weight",
+        "backbone.att_layers.0.lin_edge.weight",
+        "backbone.att_layers.0.lin_skip.weight",
+        "backbone.att_layers.0.lin_concate.weight",
+        "backbone.att_layers.0.lin_msg_update.weight",
+        "backbone.att_layers.0.msg_layer.0.weight",
+        "backbone.att_layers.0.msg_layer.1.weight",
+        "backbone.att_layers.0.geometry_residual.0.weight",
+        "backbone.att_layers.0.geometry_residual.2.weight",
+        "backbone.att_layers.1.lin_key.weight",
+        "backbone.att_layers.1.lin_query.weight",
+        "backbone.att_layers.1.lin_value.weight",
+        "backbone.att_layers.1.lin_edge.weight",
+        "backbone.att_layers.1.lin_skip.weight",
+        "backbone.att_layers.1.lin_concate.weight",
+        "backbone.att_layers.1.lin_msg_update.weight",
+        "backbone.att_layers.1.msg_layer.0.weight",
+        "backbone.att_layers.1.msg_layer.1.weight",
+        "backbone.att_layers.1.geometry_residual.0.weight",
+        "backbone.att_layers.1.geometry_residual.2.weight",
+        "backbone.att_layers.2.lin_key.weight",
+        "backbone.att_layers.2.lin_query.weight",
+        "backbone.att_layers.2.lin_value.weight",
+        "backbone.att_layers.2.lin_edge.weight",
+        "backbone.att_layers.2.lin_skip.weight",
+        "backbone.att_layers.2.lin_concate.weight",
+        "backbone.att_layers.2.lin_msg_update.weight",
+        "backbone.att_layers.2.msg_layer.0.weight",
+        "backbone.att_layers.2.msg_layer.1.weight",
+        "backbone.att_layers.2.geometry_residual.0.weight",
+        "backbone.att_layers.2.geometry_residual.2.weight",
+        "backbone.att_layers.3.lin_key.weight",
+        "backbone.att_layers.3.lin_query.weight",
+        "backbone.att_layers.3.lin_value.weight",
+        "backbone.att_layers.3.lin_edge.weight",
+        "backbone.att_layers.3.lin_skip.weight",
+        "backbone.att_layers.3.lin_concate.weight",
+        "backbone.att_layers.3.lin_msg_update.weight",
+        "backbone.att_layers.3.msg_layer.0.weight",
+        "backbone.att_layers.3.msg_layer.1.weight",
+        "backbone.att_layers.3.geometry_residual.0.weight",
+        "backbone.att_layers.3.geometry_residual.2.weight",
+        "backbone.att_layers.4.lin_key.weight",
+        "backbone.att_layers.4.lin_query.weight",
+        "backbone.att_layers.4.lin_value.weight",
+        "backbone.att_layers.4.lin_edge.weight",
+        "backbone.att_layers.4.lin_skip.weight",
+        "backbone.att_layers.4.lin_concate.weight",
+        "backbone.att_layers.4.lin_msg_update.weight",
+        "backbone.att_layers.4.msg_layer.0.weight",
+        "backbone.att_layers.4.msg_layer.1.weight",
+        "backbone.att_layers.4.geometry_residual.0.weight",
+        "backbone.att_layers.4.geometry_residual.2.weight",
+        "backbone.fc.0.weight",
+        "backbone.fc_out.weight"
+      ],
+      [
+        "backbone.atom_embedding.bias",
+        "backbone.rbf.1.bias",
+        "backbone.rbf.3.bias",
+        "backbone.edge_init.0.bias",
+        "backbone.edge_init.2.bias",
+        "backbone.angle_init_layers.0.bias",
+        "backbone.angle_init_layers.2.bias",
+        "backbone.att_layers.0.lin_key.bias",
+        "backbone.att_layers.0.lin_query.bias",
+        "backbone.att_layers.0.lin_value.bias",
+        "backbone.att_layers.0.lin_skip.bias",
+        "backbone.att_layers.0.lin_concate.bias",
+        "backbone.att_layers.0.lin_msg_update.bias",
+        "backbone.att_layers.0.msg_layer.0.bias",
+        "backbone.att_layers.0.msg_layer.1.bias",
+        "backbone.att_layers.0.bn.weight",
+        "backbone.att_layers.0.bn.bias",
+        "backbone.att_layers.0.layer_norm.weight",
+        "backbone.att_layers.0.layer_norm.bias",
+        "backbone.att_layers.0.geometry_residual.0.bias",
+        "backbone.att_layers.0.geometry_residual.2.bias",
+        "backbone.att_layers.1.lin_key.bias",
+        "backbone.att_layers.1.lin_query.bias",
+        "backbone.att_layers.1.lin_value.bias",
+        "backbone.att_layers.1.lin_skip.bias",
+        "backbone.att_layers.1.lin_concate.bias",
+        "backbone.att_layers.1.lin_msg_update.bias",
+        "backbone.att_layers.1.msg_layer.0.bias",
+        "backbone.att_layers.1.msg_layer.1.bias",
+        "backbone.att_layers.1.bn.weight",
+        "backbone.att_layers.1.bn.bias",
+        "backbone.att_layers.1.layer_norm.weight",
+        "backbone.att_layers.1.layer_norm.bias",
+        "backbone.att_layers.1.geometry_residual.0.bias",
+        "backbone.att_layers.1.geometry_residual.2.bias",
+        "backbone.att_layers.2.lin_key.bias",
+        "backbone.att_layers.2.lin_query.bias",
+        "backbone.att_layers.2.lin_value.bias",
+        "backbone.att_layers.2.lin_skip.bias",
+        "backbone.att_layers.2.lin_concate.bias",
+        "backbone.att_layers.2.lin_msg_update.bias",
+        "backbone.att_layers.2.msg_layer.0.bias",
+        "backbone.att_layers.2.msg_layer.1.bias",
+        "backbone.att_layers.2.bn.weight",
+        "backbone.att_layers.2.bn.bias",
+        "backbone.att_layers.2.layer_norm.weight",
+        "backbone.att_layers.2.layer_norm.bias",
+        "backbone.att_layers.2.geometry_residual.0.bias",
+        "backbone.att_layers.2.geometry_residual.2.bias",
+        "backbone.att_layers.3.lin_key.bias",
+        "backbone.att_layers.3.lin_query.bias",
+        "backbone.att_layers.3.lin_value.bias",
+        "backbone.att_layers.3.lin_skip.bias",
+        "backbone.att_layers.3.lin_concate.bias",
+        "backbone.att_layers.3.lin_msg_update.bias",
+        "backbone.att_layers.3.msg_layer.0.bias",
+        "backbone.att_layers.3.msg_layer.1.bias",
+        "backbone.att_layers.3.bn.weight",
+        "backbone.att_layers.3.bn.bias",
+        "backbone.att_layers.3.layer_norm.weight",
+        "backbone.att_layers.3.layer_norm.bias",
+        "backbone.att_layers.3.geometry_residual.0.bias",
+        "backbone.att_layers.3.geometry_residual.2.bias",
+        "backbone.att_layers.4.lin_key.bias",
+        "backbone.att_layers.4.lin_query.bias",
+        "backbone.att_layers.4.lin_value.bias",
+        "backbone.att_layers.4.lin_skip.bias",
+        "backbone.att_layers.4.lin_concate.bias",
+        "backbone.att_layers.4.lin_msg_update.bias",
+        "backbone.att_layers.4.msg_layer.0.bias",
+        "backbone.att_layers.4.msg_layer.1.bias",
+        "backbone.att_layers.4.bn.weight",
+        "backbone.att_layers.4.bn.bias",
+        "backbone.att_layers.4.layer_norm.weight",
+        "backbone.att_layers.4.layer_norm.bias",
+        "backbone.att_layers.4.geometry_residual.0.bias",
+        "backbone.att_layers.4.geometry_residual.2.bias",
+        "backbone.fc.0.bias",
+        "backbone.fc_out.bias"
+      ]
+    ],
+    "optimizer_initial_groups": [
+      {
+        "lr": 3.200000000000002e-05,
+        "betas": [
+          0.95,
+          0.999
+        ],
+        "eps": 1e-08,
+        "weight_decay": 1e-05,
+        "amsgrad": false,
+        "foreach": null,
+        "maximize": false,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "initial_lr": 3.2e-05,
+        "max_lr": 0.0008,
+        "min_lr": 3.1999999999999997e-09,
+        "max_momentum": 0.95,
+        "base_momentum": 0.85,
+        "params": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63
+        ]
+      },
+      {
+        "weight_decay": 0,
+        "lr": 3.200000000000002e-05,
+        "betas": [
+          0.95,
+          0.999
+        ],
+        "eps": 1e-08,
+        "amsgrad": false,
+        "foreach": null,
+        "maximize": false,
+        "capturable": false,
+        "differentiable": false,
+        "fused": null,
+        "initial_lr": 3.2e-05,
+        "max_lr": 0.0008,
+        "min_lr": 3.1999999999999997e-09,
+        "max_momentum": 0.95,
+        "base_momentum": 0.85,
+        "params": [
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80,
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100,
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120,
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141,
+          142
+        ]
+      }
+    ],
+    "scheduler_initial_state": {
+      "total_steps": 208800,
+      "_schedule_phases": [
+        {
+          "end_step": 62639.0,
+          "start_lr": "initial_lr",
+          "end_lr": "max_lr",
+          "start_momentum": "max_momentum",
+          "end_momentum": "base_momentum"
+        },
+        {
+          "end_step": 208799,
+          "start_lr": "max_lr",
+          "end_lr": "min_lr",
+          "start_momentum": "base_momentum",
+          "end_momentum": "max_momentum"
+        }
+      ],
+      "anneal_func": {
+        "module": "torch.optim.lr_scheduler",
+        "qualname": "OneCycleLR._annealing_cos",
+        "source_sha256": "dc429811cd6485a1b4fe8fa952724e1c94ae8ab6367ab39a03b6f71a8eedc36d"
+      },
+      "cycle_momentum": true,
+      "use_beta1": true,
+      "base_lrs": [
+        3.2e-05,
+        3.2e-05
+      ],
+      "last_epoch": 0,
+      "verbose": false,
+      "_step_count": 1,
+      "_get_lr_called_within_step": false,
+      "_last_lr": [
+        3.200000000000002e-05,
+        3.200000000000002e-05
+      ]
+    },
+    "full_sources": {
+      "scope": "ORIGINAL_OPT300_ACTUAL_IGNITE_STORAGE_V3",
+      "schema": "bandgap_OPT300_Ignite_final_epoch_storage_v3",
+      "sources": {
+        "__init__.py": "700958837c0943326b1849e14196444211335ffdf5ac4057cfe835530b6f46a4",
+        "data.py": "4a868b31024f9de304106667e5005ff92c0ac8703ab4937ca43c45d14c0a37e8",
+        "runtime.py": "611ec6f324e6057e7a57a402e440447f06df83b600bb9d093f08f5517a79ee44",
+        "engine_state.py": "56904cc51fb8169904f18bcd28f5e38ade8c3578e4e626d3daef43419f7d5e10",
+        "cpu_acceptance.py": "f503b42d55129cf9450d4c8cc2259fa86aafd0f346658938f989257df0134201",
+        "training.py": "e8ad444e063805f4f0f6d13fffac2050117b645c0886d1f86bb5f3dae03d36cd",
+        "flow.py": "82eae9ec899cdbb668f1dae91f08b6e09fcb36abf2386f898a7ab6384d7b11ec",
+        "run_train.py": "67c187598340ea854486ca874439e28487c8a3e76a82a982f8e8d8aab29c34d0",
+        "model.py": "84f30593a9f7831cd6dc5deb08de36f1b0787855d5cfcae5aa9c1ffbce817ea9",
+        "rolling.py": "91072b1bef0d082a0db0c3ce46737ad928e3ebf90f6b459ba15081119c8d892c",
+        "evaluate.py": "6bd7d8bc0e83cd189dc5780d050280213aa47b14c18588273967b11a050c17a4"
+      },
+      "code_assets": {
+        "protocol_v3.json": "239c9fa711d92a6b81d8b54f1d0edd1289c89e6e549286ac47de1205b60ddbb6",
+        "START_DR_SEED123_GPU1.sh": "0380ff7728ddf38ae7bb109231edee1bdab3017cd041eee79cc5b2aa49a0a156",
+        "EVALUATE_FINAL_EPOCH300_GPU1.sh": "efa101e85d3f4b723196935149f8aa5af0e462584e42d7d505c0e2c5e86e5d14"
+      },
+      "data_assets": {
+        "FROZEN_INPUT_SHA256.json": "fe4c08c22fe4933fcb78c032d5ae5ec4cd6e8da8bd253586383edc3511ea377b",
+        "task_config.json": "d37a876caeb5a6d8cb8d8c7a3b24c7038d6975e8e37181bcec8776618cc7d180",
+        "labels_train_validation.json": "22ac9b6870188429e16bc9d98a2352a15b38a4b06d49a3d9912c8b1727df7a57",
+        "TASK_DATA.json": "66b6e58ab8816e13ece612fd4834f85adb9c2fd397b53d7d46a964e8a78348ad",
+        "FORMATION_PARENT_PROVENANCE.json": "a4705e096b2ea50c688bb28231e30b98501b9ddaaaf8907e7a712c5ea3b99a41",
+        "split_manifest.json": "899061a5883b4dd6d3f44537fed32bb6a77f67c6f72faac8f47239f34a85f80d",
+        "BANDGAP_DATA_AUDIT.json": "fc00d177d8d558e110a6c494e0147492480236c006cc86235f3f2f20a0411db3"
+      },
+      "parent_v2_source_manifest_sha256": "f3c380403a0e2507cee13d7598b7707ac16e5963b470b14810392481bb616fa0"
+    },
+    "software_versions": {
+      "python": "3.10.21 (main, Aug 27 2026, 14:42:07) [GCC 14.3.0]",
+      "torch": "2.2.1+cu121",
+      "torch-geometric": "2.5.2",
+      "torch-scatter": "2.1.2+pt22cu121",
+      "torch-sparse": "0.6.18+pt22cu121",
+      "jarvis-tools": "2022.9.16",
+      "numpy": "1.26.4"
+    },
+    "gradient_clipping": null,
+    "early_stopping": null,
+    "CPU_seed_only_accelerator_side_effects_suppressed": false
+  },
+  "parameters": {
+    "total": 3026881,
+    "trainable": 3026881,
+    "residual": 146240,
+    "backbone": 2880641,
+    "note": "Trainable is allocation, not proof every parameter participates; original unused modules retained"
+  },
+  "output_dir": "@workspace/ppaic_s1_pilot/bandgap_opt_300_runs/bgopt3_dr_seed3407_20261028_115647",
+  "cpu_report": "@workspace/ppaic_s1_pilot/bandgap_opt_300_runs/rolling_v3_cpu_20261027_122856_retry1/CPU_ACCEPTANCE.json",
+  "engineering_differences": [
+    "Complete recovery commit after original Val/periodic-train evaluation, so all epoch RNG is durable",
+    "2 full states+1 extra best-Val; final formal Test strictly final epoch, never best-Val",
+    "Cached model-used graph input identical; unused duplicate line graph batch omitted for use_angle=False",
+    "No automatic Test; user manual evaluator only"
+  ]
+}
