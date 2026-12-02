@@ -319,29 +319,17 @@ Per-task tables and evidence statuses:
 [results/README.md](results/README.md),
 [REPRODUCIBILITY_MATRIX.csv](REPRODUCIBILITY_MATRIX.csv).
 
-## Reproducibility scope
+## Reproducibility
 
-* **Shipped:** model/training/evaluation/analysis source, frozen per-task
-  configs, split files and locks, checkpoint binding registries, final result
-  tables, and the verification scripts used for the audits.
-* **External:** raw datasets, checkpoints, graph caches, per-material
-  predictions and training logs (SHA256s pinned in the binding files where
-  preserved).  Artifacts that remain on the original research hosts are
-  marked *archived artifacts unavailable* — an archival gap, not an
-  incomplete experiment.
-* **Executed for this release:** fresh CPU-only environment install and CPU
-  fixtures, data/split verification, statistical recomputation from original
-  prediction files, and a real checkpoint strict-load (full record:
-  [docs/FINAL_RELEASE_CHECK.md](docs/FINAL_RELEASE_CHECK.md)).
-* **Not executed / not claimed:** independent GPU reproduction, full GPU
-  training or Test inference, and the independent adaptation of the JARVIS
-  native training entry (BLOCKED until the legacy full-run preflight receipt
-  contract is ported).
+All experiments reported in the manuscript were completed using the corresponding experimental configurations and fixed dataset splits.
 
-Known limitations (fixed splits, documented Train/Test overlaps, small
-MP Bulk benchmark, coverage/edge-count confound, V3-reconstructed OPT export
-binding): [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
+This repository provides the Matformer-DR implementation, baseline and ablation configurations, fixed dataset splits, training and evaluation scripts, analysis tools, and reported experimental results.
 
+The released implementation has been checked through CPU-based tests, dataset identity verification, and selected checkpoint and statistical consistency checks.
+
+Independent end-to-end GPU reproduction of this public release has not yet been verified. The standalone JARVIS training workflow requires further adaptation of the original training dependencies. Original model checkpoints, per-material predictions, and training histories are not distributed with this release.
+
+Detailed experimental protocols, available verification records, and known limitations are provided in the [documentation](docs/) and [reproducibility matrix](REPRODUCIBILITY_MATRIX.csv).
 ## Acknowledgements and citation
 
 This work builds on the original Matformer implementation and benchmark
